@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 28 Nov 2026 07:33:47 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:33:54 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 97: Anthropic Şifreleri Kırdı mı? | 30 Kasım 2026</title>
+      <description>Anthropic'in kriptografi dünyasını sarsan teorik keşfi, Nvidia CEO'su Jensen Huang'ın Kongre'ye çağrılması ve Hugging Face'te bulunan zararlı yapay zeka modelleri... Bugün yapay zeka dünyasında oldukça ağır bir gündem var. Future with Serdar'da her gelişmeyi sade ve net anlatıyoruz.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_097.mp3" length="3382567" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-97</guid>
+      <pubDate>Mon, 30 Nov 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:27</itunes:duration>
+      <itunes:episode>97</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 96: SAP'nin İşten Çıkarma Planı, Anthropic'in Tuzak Testi ve Nvidia'nın Sevkiyat Durdurması | 28 Kasım 2026</title>
       <description>Bugünkü bölümde yapay zekanın iş dünyasında bıraktığı izleri konuşuyoruz. SAP'nin 10 bin çalışanıyla yollarını ayırmayı değerlendirmesi, Anthropic'in Claude modellerini tuzağa düşüren Siren testi ve Nvidia'nın Güneydoğu Asya'ya sunucu sevkiyatlarını durdurması gündemin üç büyük başlığı. Teknolojiyi sadece aktarmıyoruz; sizin için ne anlama geldiğini de açıklıyoruz.</description>
