@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 30 Nov 2026 07:33:54 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:52:47 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 98: Amazon'un Kendi Modeli, Türkiye'nin AI Hamlesi ve Uzay Veri Merkezi | 2 Aralık 2026</title>
+      <description>Amazon ilk açık ağırlıklı yapay zeka modeli Ergo'yu duyurdu; kurumsal veri gizliliğine odaklanan bu dev model ne anlama geliyor? Türkiye 10 bin yapay zeka uzmanı yetiştirme hedefini açıkladı. SpaceX ise yılda 19 milyar dolarlık çip uzaya fırlatmayı planlıyor. Tüm bunları ve günün pratik ipucunu bu bölümde bulabilirsiniz.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_098.mp3" length="3166460" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-98</guid>
+      <pubDate>Wed, 02 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:14</itunes:duration>
+      <itunes:episode>98</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 97: Anthropic Şifreleri Kırdı mı? | 30 Kasım 2026</title>
       <description>Anthropic'in kriptografi dünyasını sarsan teorik keşfi, Nvidia CEO'su Jensen Huang'ın Kongre'ye çağrılması ve Hugging Face'te bulunan zararlı yapay zeka modelleri... Bugün yapay zeka dünyasında oldukça ağır bir gündem var. Future with Serdar'da her gelişmeyi sade ve net anlatıyoruz.</description>

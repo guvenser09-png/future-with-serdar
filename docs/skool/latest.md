@@ -1,15 +1,15 @@
-Bugün kriptografi dünyasında öyle bir şey konuşuluyor ki, 'bu gerçek mi?' diye iki kez sormadan edemiyor insan.
+Amazon'un yeni modeli, Türkiye'nin 2030 hedefleri ve uzayda veri merkezi — bugün oldukça yoğun bir gün.
 
-🔐 **Anthropic Şifreleri Kırdı mı?**
-Anthropik'in bir RSA test anahtarını Claude ile çarpanlarına ayırdığı iddia ediliyor; ardından MIT'te gizli bir toplantı düzenlendi, program satırları silindi, kriptografi uzmanlarından oluşan acil bir inceleme grubu kuruldu. Resmi bir açıklama henüz yok, tüm bunlar şimdilik X üzerindeki bir analiz yazısına dayanıyor — ama tanınan uzmanlar alarm veriyor. Senin için anlamı: Bankacılık ve SSL sistemlerin bugün tehlikede değil, ama kuantum sonrası şifrelemeye geçiş planını artık masaya yatırma zamanı.
+🤖 **Amazon Ergo Çıktı**
+Amazon, 1,1 trilyon parametreli açık ağırlıklı modeli Ergo'yu duyurdu. Turbo modda saniyede 2.200 token üretiyor. Asıl mesaj net: Verilerini dışarıya gönderme, modeli kendin çalıştır, kontrol sende kalsın. Kurumsal veri gizliliği konusunu ciddiye alıyorsan, açık model seçeneklerini değerlendirme vakti gelmiş olabilir.
 
-⚖️ **Jensen Huang Kongre'de İfade Verecek**
-Nvidia CEO'su bu hafta hem kapalı hem açık oturumlarda Kongre önüne çıkıyor; gündemde Çinli casusluk iddiası ve çiplerin yasadışı yollarla Çin'e kaçırılması var. Çip tedariki artık salt teknik değil, jeopolitik bir mesele.
+🇹🇷 **Türkiye'den AI Hamlesi**
+Sanayi Bakanı Kacır, 2030 Eylem Planı'nı açıkladı: 10 bin ileri düzey uzman, 100 bin uygulama profesyoneli, 10 milyar dolarlık veri merkezi yatırımı ve 2 bin kamu veri seti hedefleniyor. Hedefler gerçekten karşılanırsa önümüzdeki yıllarda Türkiye'deki AI ekosistemi ciddi bir ivme kazanacak.
 
-⚠️ **Hugging Face'te Zararlı Yazılım**
-Beş GGUF modeli içine Windows zararlısı gizlenmiş halde yayınlandı ve 2.400'den fazla kez indirildi. Modeli indirmeden önce Model Card'ı ve yükleyenin geçmişini mutlaka kontrol edin, gerekirse VirusTotal'da taratın.
+🚀 **Uzayda Veri Merkezi**
+Nvidia ve SpaceX, Kyber Galaxy adında uzay bilgisayar sistemi duyurdu; yörüngede bir milyon veri merkezi uydusu hedefleniyor. 2027'de başlaması planlanan bu proje heyecan verici, ancak FCC koşulları ve çevre kaygıları göz önünde bulundurulursa henüz spekülasyon boyutunda.
 
-Siz kuantum sonrası şifrelemeye geçiş için kurumunuzda ne kadar hazır hissediyorsunuz?
+Sana sorum şu: Türkiye'nin 2030 AI hedeflerini gerçekçi buluyor musun?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.
