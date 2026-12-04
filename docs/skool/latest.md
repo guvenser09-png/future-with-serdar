@@ -1,15 +1,15 @@
-Amazon'un yeni modeli, Türkiye'nin 2030 hedefleri ve uzayda veri merkezi — bugün oldukça yoğun bir gün.
+Dünyanın en güçlü çip şirketinin CEO'su Senato kürsüsünde köşeye sıkıştırıldı — ve bu sadece bir şirketin sorunu değil.
 
-🤖 **Amazon Ergo Çıktı**
-Amazon, 1,1 trilyon parametreli açık ağırlıklı modeli Ergo'yu duyurdu. Turbo modda saniyede 2.200 token üretiyor. Asıl mesaj net: Verilerini dışarıya gönderme, modeli kendin çalıştır, kontrol sende kalsın. Kurumsal veri gizliliği konusunu ciddiye alıyorsan, açık model seçeneklerini değerlendirme vakti gelmiş olabilir.
+🔴 **Jensen Huang Kongre'de Zor Anlar Yaşadı**
+Nvidia CEO'su Jensen Huang, Blackwell çiplerinin Megaspeed adlı bir şirket aracılığıyla Çin'e kaçırıldığı iddialarıyla iki gün boyunca sorgulandı. Üstelik söz konusu şirketin eski CEO'su ile kişisel bir ilişki yaşadığını da ilk kez açıkça doğruladı. Nvidia çiplerine erişmek isteyen Türk geliştiriciler ve şirketler için ihracat kısıtlamalarının önümüzdeki dönemde daha da sıkılaşabileceğini göz önünde bulundurmalısın.
 
-🇹🇷 **Türkiye'den AI Hamlesi**
-Sanayi Bakanı Kacır, 2030 Eylem Planı'nı açıkladı: 10 bin ileri düzey uzman, 100 bin uygulama profesyoneli, 10 milyar dolarlık veri merkezi yatırımı ve 2 bin kamu veri seti hedefleniyor. Hedefler gerçekten karşılanırsa önümüzdeki yıllarda Türkiye'deki AI ekosistemi ciddi bir ivme kazanacak.
+🟢 **Google Gemini 4 Live Yayında**
+Gerçek zamanlı sesli asistan Gemini 4 Live, ilk yanıtı 0,39 saniyede üretiyor; 70'ten fazla dilde anlık çeviri ise Google Meet'e entegre edildi. Farklı dillerde müşteriye dokunan girişimciler için ciddi bir kolaylık.
 
-🚀 **Uzayda Veri Merkezi**
-Nvidia ve SpaceX, Kyber Galaxy adında uzay bilgisayar sistemi duyurdu; yörüngede bir milyon veri merkezi uydusu hedefleniyor. 2027'de başlaması planlanan bu proje heyecan verici, ancak FCC koşulları ve çevre kaygıları göz önünde bulundurulursa henüz spekülasyon boyutunda.
+🟡 **Bitcoin İki Yılın Dibinde**
+Büyük teknoloji şirketleri post-kuantum kriptografiye geçiş çağrısını destekleyince Bitcoin 52.000 dolara geriledi. Binance yönetimi anlık bir tehdit olmadığını söylüyor ama sinyal görmezden gelinemez.
 
-Sana sorum şu: Türkiye'nin 2030 AI hedeflerini gerçekçi buluyor musun?
+💬 Sence kuantum tehdidi kripto için gerçek bir kırılma noktası mı, yoksa henüz erken mi?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.

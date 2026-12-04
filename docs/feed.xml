@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 02 Dec 2026 05:52:47 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:35:16 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 99: Jensen Huang Senato'da, Gemini 4 Live ve Bitcoin Çöküşü | 4 Aralık 2026</title>
+      <description>Bugün Nvidia CEO'su Jensen Huang, Senato'da tam anlamıyla sıkıştırıldı. Google Gemini 4 Live ile gerçek zamanlı sesli yapay zeka devreye girdi. Ve Bitcoin, yapay zekanın kriptografi güvenliğini tehdit ettiğine dair açıklamalar ardından iki yılın en düşük seviyesine indi. Future with Serdar'da bugün çok şey var.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_099.mp3" length="3830330" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-99</guid>
+      <pubDate>Fri, 04 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:55</itunes:duration>
+      <itunes:episode>99</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 98: Amazon'un Kendi Modeli, Türkiye'nin AI Hamlesi ve Uzay Veri Merkezi | 2 Aralık 2026</title>
       <description>Amazon ilk açık ağırlıklı yapay zeka modeli Ergo'yu duyurdu; kurumsal veri gizliliğine odaklanan bu dev model ne anlama geliyor? Türkiye 10 bin yapay zeka uzmanı yetiştirme hedefini açıkladı. SpaceX ise yılda 19 milyar dolarlık çip uzaya fırlatmayı planlıyor. Tüm bunları ve günün pratik ipucunu bu bölümde bulabilirsiniz.</description>

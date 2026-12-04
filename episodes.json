@@ -1,5 +1,14 @@
 [
   {
+    "episode_number": 99,
+    "date": "2026-12-04",
+    "title": "Bölüm 99: Jensen Huang Senato'da, Gemini 4 Live ve Bitcoin Çöküşü | 4 Aralık 2026",
+    "description": "Bugün Nvidia CEO'su Jensen Huang, Senato'da tam anlamıyla sıkıştırıldı. Google Gemini 4 Live ile gerçek zamanlı sesli yapay zeka devreye girdi. Ve Bitcoin, yapay zekanın kriptografi güvenliğini tehdit ettiğine dair açıklamalar ardından iki yılın en düşük seviyesine indi. Future with Serdar'da bugün çok şey var.",
+    "duration_sec": 235,
+    "mp3_url": "https://guvenser09-png.github.io/future-with-serdar/episodes/episode_099.mp3",
+    "mp3_bytes": 3830330
+  },
+  {
     "episode_number": 98,
     "date": "2026-12-02",
     "title": "Bölüm 98: Amazon'un Kendi Modeli, Türkiye'nin AI Hamlesi ve Uzay Veri Merkezi | 2 Aralık 2026",
