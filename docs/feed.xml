@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 04 Dec 2026 07:35:16 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:34:18 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 100: George Hotz Teslim Bayrağı Çekti | 6 Aralık 2026</title>
+      <description>George Hotz, yapay zekanın artık kendisinden daha zeki olduğunu açıkça kabul etti. YouTube tam yapay zeka müziklerini abonelik gelirinden dışlarken, 'vibe hacking' adı verilen yeni tehdit siber saldırı eşiğini tehlikeli biçimde düşürüyor. Future with Serdar'da bugünün en çarpıcı üç gelişmesini ve pratik çıkarımlarını bulacaksınız.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_100.mp3" length="2751776" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-100</guid>
+      <pubDate>Sun, 06 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:02:48</itunes:duration>
+      <itunes:episode>100</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 99: Jensen Huang Senato'da, Gemini 4 Live ve Bitcoin Çöküşü | 4 Aralık 2026</title>
       <description>Bugün Nvidia CEO'su Jensen Huang, Senato'da tam anlamıyla sıkıştırıldı. Google Gemini 4 Live ile gerçek zamanlı sesli yapay zeka devreye girdi. Ve Bitcoin, yapay zekanın kriptografi güvenliğini tehdit ettiğine dair açıklamalar ardından iki yılın en düşük seviyesine indi. Future with Serdar'da bugün çok şey var.</description>
