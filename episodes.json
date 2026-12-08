@@ -1,5 +1,14 @@
 [
   {
+    "episode_number": 101,
+    "date": "2026-12-08",
+    "title": "Bölüm 101: Siri Türkçe Konuşuyor, Dev Ortaklık ve Nvidia'nın Gizli Anlaşması | 8 Aralık 2026",
+    "description": "iOS 27.3 RC ile Siri AI artık Türkçe geliyor. OpenAI, Nvidia ve Microsoft yapay zeka ajanlarını birbirine bağlamak için güç birliği yaptı. Ve Nvidia'nın yıllar önce Çin'le yaptığı gizli olmayan ama kamuya açık da olmayan anlaşmanın DeepSeek'e nasıl yardımcı olduğu gün yüzüne çıktı. Future with Serdar'da bugünün en sıcak üç gelişmesini mercek altına alıyoruz.",
+    "duration_sec": 205,
+    "mp3_url": "https://guvenser09-png.github.io/future-with-serdar/episodes/episode_101.mp3",
+    "mp3_bytes": 3354020
+  },
+  {
     "episode_number": 100,
     "date": "2026-12-06",
     "title": "Bölüm 100: George Hotz Teslim Bayrağı Çekti | 6 Aralık 2026",

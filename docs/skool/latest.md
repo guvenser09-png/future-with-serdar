@@ -1,15 +1,15 @@
-Dünyanın en iyi yazılımcılarından biri "modeller beni geçti" dedi — ve bunu hafife almamak lazım.
+Türk kullanıcılar için yıllardır beklenen an nihayet geliyor gibi görünüyor.
 
-🤯 **George Hotz teslim bayrağı çekti**
-İlk iPhone kilidini kıran, kendi yapay zeka şirketini kuran Hotz, dün yayımladığı yazıda modellerin hem kod yazmada hem GPU optimizasyonunda kendisini geçtiğini açıkça kabul etti. Bu tür insanlar bunu ancak gerçekten inanıyorlarsa söyler. Senin için anlamı: Bu araçları kullanmayı öğrenmek artık bir tercih değil, zorunluluk.
+🍎 **Siri AI artık Türkçe konuşuyor**
+Apple, iOS 27.3 RC sürümünü geliştiricilere dağıttı; bu güncellemeyle Siri AI Türkçe dil desteği kazanıyor. Özetleme, yazma asistanı, akıllı yanıtlar gibi Apple Intelligence özellikleri artık ana dilinde çalışacak.
 
-🎵 **YouTube AI müziği gelir havuzundan çıkarıyor**
-Tamamen yapay zeka tarafından üretilen parçalar, abonelik geliri havuzundan pay alamayacak. Platform AI müziği yasaklamıyor; sadece insan emeği olan içerikleri ayrıştırıyor. İçerik üreticiler bu ayrımı şimdiden not etmeli.
+🔗 **Dört devden ajan birlikte çalışabilirlik hamlesi**
+OpenAI, Nvidia, Microsoft ve Notion, yapay zeka ajanlarını birbirine bağlayan ortak bir standart girişimi başlattı. Şu an bir ajana öğrettiğin her şeyi başka platformda sıfırdan tekrarlamak zorunda kalıyorsun; bu adım o sorunu çözmeyi hedefliyor.
 
-🔓 **Vibe hacking: Saldırı eşiği düşüyor**
-Akıllı televizyon gibi cihazları manipüle etmek artık tek bir komuta indi. Teknik bilgi değil, doğru soru yeterli. Evinizdeki akıllı cihazların güncellemelerini ertelemek eskisinden çok daha riskli.
+🔍 **Nvidia'nın Çin anlaşması mercek altında**
+TechCrunch, Nvidia'nın Mellanox satın alımı sırasında Çin rekabet otoritesiyle yaptığı iddia edilen gizli olmayan ama kamuya açık olmayan anlaşmayı gündeme getirdi. DeepSeek'in kısıtlı H800 çiplerindeki bant genişliği açığını Mellanox'un InfiniBand teknolojisiyle kapattığı öne sürülüyor; ihracat ihlali mi yoksa yasal boşluk mu sorusu henüz yanıtsız.
 
-Sizce yazılımcılar için en kritik dönüm noktası bu mu, yoksa daha büyük bir eşik mi var önümüzde?
+Siri'nin Türkçe desteğiyle en çok hangi özelliği kullanmak istersin?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.
