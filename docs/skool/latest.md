@@ -1,15 +1,15 @@
-Türk kullanıcılar için yıllardır beklenen an nihayet geliyor gibi görünüyor.
+Türk kullanıcıları doğrudan etkileyen bir Google haberinden başlıyoruz — artık toplantılarınız Türkçe özetleniyor.
 
-🍎 **Siri AI artık Türkçe konuşuyor**
-Apple, iOS 27.3 RC sürümünü geliştiricilere dağıttı; bu güncellemeyle Siri AI Türkçe dil desteği kazanıyor. Özetleme, yazma asistanı, akıllı yanıtlar gibi Apple Intelligence özellikleri artık ana dilinde çalışacak.
+🎙️ **Google Meet Türkçe not almaya başladı**
+Gemini, Meet'teki not alma ve altyazı desteğini 25 dile genişletti; Türkçe de bu listede. Toplantı sırasında arka planda dinleyip otomatik Türkçe özet çıkarabiliyor. Ekibiniz Google Workspace kullanıyorsa bu özelliği bugün deneyebilirsiniz; toplantı sonrası mail yazma derdinden kurtulabilirsiniz.
 
-🔗 **Dört devden ajan birlikte çalışabilirlik hamlesi**
-OpenAI, Nvidia, Microsoft ve Notion, yapay zeka ajanlarını birbirine bağlayan ortak bir standart girişimi başlattı. Şu an bir ajana öğrettiğin her şeyi başka platformda sıfırdan tekrarlamak zorunda kalıyorsun; bu adım o sorunu çözmeyi hedefliyor.
+🤖 **Gemini iş yeri ajanı küresel olarak yayınlandı**
+Google'ın iş odaklı yapay zeka ajanı artık e-postanıza, takviminize ve Slack gibi servislere erişerek sizin adınıza görev üstlenebiliyor. 'Minis' adlı özelleştirilmiş mini ajanlar ise küçük ekipler için özellikle işe yarayabilir; Chat'te etiketleyip checklist hazırlatmak bu kadar basit.
 
-🔍 **Nvidia'nın Çin anlaşması mercek altında**
-TechCrunch, Nvidia'nın Mellanox satın alımı sırasında Çin rekabet otoritesiyle yaptığı iddia edilen gizli olmayan ama kamuya açık olmayan anlaşmayı gündeme getirdi. DeepSeek'in kısıtlı H800 çiplerindeki bant genişliği açığını Mellanox'un InfiniBand teknolojisiyle kapattığı öne sürülüyor; ihracat ihlali mi yoksa yasal boşluk mu sorusu henüz yanıtsız.
+🧠 **Sinir ağı üreten model: Theta**
+Weight Space Labs, başka modellerin ağırlıklarından öğrenen 3 milyar parametreli Theta'yı açık kaynak olarak yayınladı. Henüz erken araştırma aşamasında ama başarılı olursa fine-tuning süreçleri kökten değişebilir; iddia büyük, sahada kanıtlanması gerekiyor.
 
-Siri'nin Türkçe desteğiyle en çok hangi özelliği kullanmak istersin?
+Siz hangisini önce deneyeceksiniz: Meet'in Türkçe özeti mi, yoksa Gemini ajanı mı?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.

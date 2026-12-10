@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 08 Dec 2026 07:33:59 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:35:21 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 102: Google'dan Türkçe Not Alma, İş Yeri Ajansı ve Sinir Ağı Üreten Model | 10 Aralık 2026</title>
+      <description>Google Meet artık Türkçe toplantı notu alıyor; Gemini iş ajansı küresel kullanıma açıldı ve özel 'Minis' ajanlar geliyor. Üstelik sinir ağlarını doğrudan ağırlık uzayında öğrenen Theta adlı temel model araştırmacılarla buluştu. Bugünkü bölümde bu üç gelişmeyi ve pratik çıkarımlarını konuşuyoruz.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_102.mp3" length="3308919" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-102</guid>
+      <pubDate>Thu, 10 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:23</itunes:duration>
+      <itunes:episode>102</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 101: Siri Türkçe Konuşuyor, Dev Ortaklık ve Nvidia'nın Gizli Anlaşması | 8 Aralık 2026</title>
       <description>iOS 27.3 RC ile Siri AI artık Türkçe geliyor. OpenAI, Nvidia ve Microsoft yapay zeka ajanlarını birbirine bağlamak için güç birliği yaptı. Ve Nvidia'nın yıllar önce Çin'le yaptığı gizli olmayan ama kamuya açık da olmayan anlaşmanın DeepSeek'e nasıl yardımcı olduğu gün yüzüne çıktı. Future with Serdar'da bugünün en sıcak üç gelişmesini mercek altına alıyoruz.</description>

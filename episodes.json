@@ -1,5 +1,14 @@
 [
   {
+    "episode_number": 102,
+    "date": "2026-12-10",
+    "title": "Bölüm 102: Google'dan Türkçe Not Alma, İş Yeri Ajansı ve Sinir Ağı Üreten Model | 10 Aralık 2026",
+    "description": "Google Meet artık Türkçe toplantı notu alıyor; Gemini iş ajansı küresel kullanıma açıldı ve özel 'Minis' ajanlar geliyor. Üstelik sinir ağlarını doğrudan ağırlık uzayında öğrenen Theta adlı temel model araştırmacılarla buluştu. Bugünkü bölümde bu üç gelişmeyi ve pratik çıkarımlarını konuşuyoruz.",
+    "duration_sec": 203,
+    "mp3_url": "https://guvenser09-png.github.io/future-with-serdar/episodes/episode_102.mp3",
+    "mp3_bytes": 3308919
+  },
+  {
     "episode_number": 101,
     "date": "2026-12-08",
     "title": "Bölüm 101: Siri Türkçe Konuşuyor, Dev Ortaklık ve Nvidia'nın Gizli Anlaşması | 8 Aralık 2026",
