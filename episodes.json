@@ -1,5 +1,14 @@
 [
   {
+    "episode_number": 103,
+    "date": "2026-12-12",
+    "title": "Bölüm 103: GPT-6.3 Astra ve Yerli Model BİLGE | 12 Aralık 2026",
+    "description": "Bugün OpenAI'ın yeni amiral gemisi GPT-6.3 Astra'yı ve TÜBİTAK'ın Türkçe büyük dil modeli BİLGE'yi konuşuyoruz. GPT-6.3 Astra artık ses ve videoyu doğrudan anlıyor; BİLGE ise Türk geliştiricilere yerli ve açık bir altyapı sunuyor. İki büyük gelişmeyi ve sizin için ne anlama geldiğini bu bölümde mercek altına aldık.",
+    "duration_sec": 217,
+    "mp3_url": "https://guvenser09-png.github.io/future-with-serdar/episodes/episode_103.mp3",
+    "mp3_bytes": 3539237
+  },
+  {
     "episode_number": 102,
     "date": "2026-12-10",
     "title": "Bölüm 102: Google'dan Türkçe Not Alma, İş Yeri Ajansı ve Sinir Ağı Üreten Model | 10 Aralık 2026",

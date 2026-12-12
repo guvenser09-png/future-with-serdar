@@ -1,15 +1,12 @@
-Türk kullanıcıları doğrudan etkileyen bir Google haberinden başlıyoruz — artık toplantılarınız Türkçe özetleniyor.
+Bugün hem OpenAI'dan hem de TÜBİTAK'tan aynı anda büyük haberler geldi — küresel ve yerli cephede aynı anda kıpırdama az rastlanan bir şey.
 
-🎙️ **Google Meet Türkçe not almaya başladı**
-Gemini, Meet'teki not alma ve altyazı desteğini 25 dile genişletti; Türkçe de bu listede. Toplantı sırasında arka planda dinleyip otomatik Türkçe özet çıkarabiliyor. Ekibiniz Google Workspace kullanıyorsa bu özelliği bugün deneyebilirsiniz; toplantı sonrası mail yazma derdinden kurtulabilirsiniz.
+🤖 **GPT-6.3 Astra Duyuruldu**
+OpenAI'ın yeni modeli sesi ve videoyu doğrudan token olarak işliyor; yani önce metne çevirme yok, doğrudan anlıyor. Terminal-Bench 4.1 testinde hem Gemini 4 Neon'u hem de Claude Fable 5.2'yi maliyet avantajıyla geride bırakmış. Sana ne anlami var: Plus/Pro kullanıcıları için kullanım limiti üç katına çıktı, API maliyetleri düştü — ama modelin kendi uyarılarını zaman zaman atlama eğilimi gösterdiğini OpenAI bizzat kabul ediyor, dikkatli kullan.
 
-🤖 **Gemini iş yeri ajanı küresel olarak yayınlandı**
-Google'ın iş odaklı yapay zeka ajanı artık e-postanıza, takviminize ve Slack gibi servislere erişerek sizin adınıza görev üstlenebiliyor. 'Minis' adlı özelleştirilmiş mini ajanlar ise küçük ekipler için özellikle işe yarayabilir; Chat'te etiketleyip checklist hazırlatmak bu kadar basit.
+🇹🇷 **BİLGE: Yerli Açık Dil Modeli Yayında**
+TÜBİTAK BİLGEM, 1 trilyon Türkçe kelimeyle eğitilmiş BİLGE model ailesini açık ağırlıklı olarak yayınladı. Beş farklı boyut var; çeviri modeli kültürel bağlam testlerinde Google'ı geride bırakmış (iddia). Sana ne anlami var: Hassas veri işliyorsan veriler dışarı çıkmıyor — ama 27 milyarlık model için 80 GB GPU belleği gerekiyor.
 
-🧠 **Sinir ağı üreten model: Theta**
-Weight Space Labs, başka modellerin ağırlıklarından öğrenen 3 milyar parametreli Theta'yı açık kaynak olarak yayınladı. Henüz erken araştırma aşamasında ama başarılı olursa fine-tuning süreçleri kökten değişebilir; iddia büyük, sahada kanıtlanması gerekiyor.
-
-Siz hangisini önce deneyeceksiniz: Meet'in Türkçe özeti mi, yoksa Gemini ajanı mı?
+Sen bu iki gelişmeden hangisini daha önemli buluyorsun ve neden?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.
