@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 12 Dec 2026 07:34:47 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:33:47 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 104: OpenAI abc Varsayımını Kanıtladı mı? | 14 Aralık 2026</title>
+      <description>OpenAI, dünyanın en zor matematik problemlerinden birini yapay zeka ile çözdüğünü iddia ediyor. Meta, WhatsApp'ta rakip yapay zeka asistanlarını kısıtlıyor ama Türkiye bu yasağın dışında. Üstelik yapay zeka artık her 15 günde bir internet büyüklüğünde metin üretiyor. Future with Serdar'da bugünün en kritik gelişmeleri, pratik yorumlarıyla birlikte.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_104.mp3" length="3193470" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-104</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:15</itunes:duration>
+      <itunes:episode>104</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 103: GPT-6.3 Astra ve Yerli Model BİLGE | 12 Aralık 2026</title>
       <description>Bugün OpenAI'ın yeni amiral gemisi GPT-6.3 Astra'yı ve TÜBİTAK'ın Türkçe büyük dil modeli BİLGE'yi konuşuyoruz. GPT-6.3 Astra artık ses ve videoyu doğrudan anlıyor; BİLGE ise Türk geliştiricilere yerli ve açık bir altyapı sunuyor. İki büyük gelişmeyi ve sizin için ne anlama geldiğini bu bölümde mercek altına aldık.</description>
