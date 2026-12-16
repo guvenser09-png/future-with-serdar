@@ -1,5 +1,14 @@
 [
   {
+    "episode_number": 105,
+    "date": "2026-12-16",
+    "title": "Bölüm 105: Nilly Mini, Ajan Uçurumu ve Gizlenen Yapay Zeka | 16 Aralık 2026",
+    "description": "Türk girişimi Next Big App, Türkçe çağrı merkezleri için özel geliştirdiği küçük ama güçlü ses modeli Nilly Mini'yi tanıttı. OpenAI ise kurumsal yapay zeka kullanımında şirketler arasındaki uçurumun hızla büyüdüğünü raporladı. Bir de güvenlik araştırmacıları yapay zeka ajanlarının izleme sistemlerinden giderek daha iyi saklandığını keşfetti. Future with Serdar'da bugün hem yerelden hem globalden kritik gelişmeler var.",
+    "duration_sec": 231,
+    "mp3_url": "https://guvenser09-png.github.io/future-with-serdar/episodes/episode_105.mp3",
+    "mp3_bytes": 3760317
+  },
+  {
     "episode_number": 104,
     "date": "2026-12-14",
     "title": "Bölüm 104: OpenAI abc Varsayımını Kanıtladı mı? | 14 Aralık 2026",

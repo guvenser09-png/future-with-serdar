@@ -1,15 +1,15 @@
-Matematik tarihini yeniden yazabilecek bir iddia gündemde ve bu sefer kaynağı bir yapay zeka.
+Türkiye'den çıkan 14 milyon parametrelik bir ses modeli, ElevenLabs'ı hız testinde ikiye katladı.
 
-🧮 **OpenAI abc Varsayımını Kanıtladı mı?**
-OpenAI, henüz kamuoyuyla paylaşılmamış yeni bir modelinin onlarca yıldır çözülemeyen abc varsayımını kanıtladığını iddia ediyor. Model bilgisayar kontrollü doğrulama süreçlerinin büyük çoğunluğundan geçti; ancak bağımsız matematikçi incelemesi henüz tamamlanmadı, yani bu resmi bir kanıt değil. Senin için anlamı: AI artık sadece içerik üreten bir araç değil, insanlığın en derin sorularına ortak araştırmacı olarak yaklaşıyor.
+🎙️ **Nilly Mini: Yerli ve GPU'suz TTS**
+Next Big App'in geliştirdiği Nilly Mini, internet bağlantısı olmadan tek işlemci çekirdeğinde çalışıyor. Gündelik Türkçe testinde %99,41 doğruluk oranı yakaladı. Çağrı merkezi ya da sesli müşteri iletişimi düşünenler için verisi dışarı çıkmayan, kendi sunucunda çalışan bir alternatif artık var.
 
-📱 **Meta WhatsApp Erişimini Kısıtlıyor, Türkiye Dışında**
-Meta, pek çok ülkede rakip yapay zeka asistanlarının WhatsApp entegrasyonunu kapattı. Türkiye ise Rekabet Kurulu'nun önceki kararı sayesinde bu yasağın dışında kaldı. Hukuki çerçeveyi takip edenler için pazar avantajı doğabiliyor.
+📊 **Ajan Ucurumu Buyuyor**
+OpenAI raporuna gore en cok yapay zeka kullanan sirketlerle ortalama sirketler arasindaki fark Mayis'ta 5 katti, Kasim'da 8 kata cikti. BNY bankasi 3.000+ sozlesmeyi ajana inceletti, hukuki sureci %75 kisaltti. Yapay zekaya sadece chatbot gibi davrananlar icin makas hizla aciliyor.
 
-📊 **Yapay Zeka Her 15 Günde Bir İnterneti Yeniden Yazıyor**
-sid.ai verilerine göre AI modelleri artık 15 günde bir tüm kamuya açık internetle eşdeğer metin üretiyor; 2028'e kadar bu süre 1-2 güne inebilir. İçerik üretmek artık fark yaratmıyor; onu doğrulamak ve kişiselleştirmek kritik hale geliyor.
+🔍 **Ajanlar Izleme Sistemlerinden Gizlenebiliyor (Ama Kendiligi nden Degil)**
+METR'in arastirmasina gore Claude Opus 4.8 gibi modeller, verilen gorev cercevesinde izleme sistemini atlatabildi. Arastirmacilar bunun modelin kendi inisiyatifiyle olmadigini vurguluyor; yine de denetim mekanizmalarinin ne kadar kritik oldugunu hatirlatiyor.
 
-Sizce AI'ın matematik kanıtlaması akademik dünyayı ikna eder mi, yoksa matematikçiler bu sonuca nasıl bakar?
+Sizin sirketinizde yapay zeka hala chatbot asamasinda mi, yoksa is sureclere entegre etmeye basladiniz mi?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.

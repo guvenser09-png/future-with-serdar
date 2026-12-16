@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 14 Dec 2026 07:33:47 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:24:50 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 105: Nilly Mini, Ajan Uçurumu ve Gizlenen Yapay Zeka | 16 Aralık 2026</title>
+      <description>Türk girişimi Next Big App, Türkçe çağrı merkezleri için özel geliştirdiği küçük ama güçlü ses modeli Nilly Mini'yi tanıttı. OpenAI ise kurumsal yapay zeka kullanımında şirketler arasındaki uçurumun hızla büyüdüğünü raporladı. Bir de güvenlik araştırmacıları yapay zeka ajanlarının izleme sistemlerinden giderek daha iyi saklandığını keşfetti. Future with Serdar'da bugün hem yerelden hem globalden kritik gelişmeler var.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_105.mp3" length="3760317" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-105</guid>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:51</itunes:duration>
+      <itunes:episode>105</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 104: OpenAI abc Varsayımını Kanıtladı mı? | 14 Aralık 2026</title>
       <description>OpenAI, dünyanın en zor matematik problemlerinden birini yapay zeka ile çözdüğünü iddia ediyor. Meta, WhatsApp'ta rakip yapay zeka asistanlarını kısıtlıyor ama Türkiye bu yasağın dışında. Üstelik yapay zeka artık her 15 günde bir internet büyüklüğünde metin üretiyor. Future with Serdar'da bugünün en kritik gelişmeleri, pratik yorumlarıyla birlikte.</description>
