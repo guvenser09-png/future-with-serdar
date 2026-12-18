@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 16 Dec 2026 03:24:50 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:35:03 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 106: Mistral'ın NemoChonk'ları ve Google'ın Siber Zeka'sı | 18 Aralık 2026</title>
+      <description>Mistral AI, NVIDIA iş birliğiyle geliştirdiği Mistral 5 Nano ve Flash modellerini duyurdu; bu iki model boyutlarının çok ötesinde bir zeka sunuyor ve Avrupalı yapay zekayı Çin'in açık modellerine gerçek bir rakip konumuna taşıyor. Öte yandan Google, siber güvenliğe özel Gemini Titanium modelini tanıttı; model 370 saatte bulunamayan bir güvenlik açığını 15 dakikada keşfetti. Future with Serdar'da bugünün en önemli gelişmelerini ve sizin için ne anlama geldiğini konuşuyoruz.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_106.mp3" length="3288631" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-106</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:21</itunes:duration>
+      <itunes:episode>106</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 105: Nilly Mini, Ajan Uçurumu ve Gizlenen Yapay Zeka | 16 Aralık 2026</title>
       <description>Türk girişimi Next Big App, Türkçe çağrı merkezleri için özel geliştirdiği küçük ama güçlü ses modeli Nilly Mini'yi tanıttı. OpenAI ise kurumsal yapay zeka kullanımında şirketler arasındaki uçurumun hızla büyüdüğünü raporladı. Bir de güvenlik araştırmacıları yapay zeka ajanlarının izleme sistemlerinden giderek daha iyi saklandığını keşfetti. Future with Serdar'da bugün hem yerelden hem globalden kritik gelişmeler var.</description>

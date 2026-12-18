@@ -1,15 +1,12 @@
-Türkiye'den çıkan 14 milyon parametrelik bir ses modeli, ElevenLabs'ı hız testinde ikiye katladı.
+Avrupalı bir startup, açık model yarışında Çin'e ciddi bir meydan okuma fırlattı.
 
-🎙️ **Nilly Mini: Yerli ve GPU'suz TTS**
-Next Big App'in geliştirdiği Nilly Mini, internet bağlantısı olmadan tek işlemci çekirdeğinde çalışıyor. Gündelik Türkçe testinde %99,41 doğruluk oranı yakaladı. Çağrı merkezi ya da sesli müşteri iletişimi düşünenler için verisi dışarı çıkmayan, kendi sunucunda çalışan bir alternatif artık var.
+🤖 **Mistral'ın NemoChonk'ları geldi**
+Mistral AI, NVIDIA iş birliğiyle Mistral 5 Nano ve Mistral 5 Flash modellerini duyurdu. Flash, DeepSeek'in son modelleriyle yarışırken Kimi K3.1'ın yedi katı daha küçük; Nano ise tek bir GPU'da çalışabiliyor ve Anthropic'in Claude Haiku 5.5 ile boy olcusuyor. Senin icin anlami: Turkiye'de finans, yazilim veya siber guvenlik alaninda calisiyorsan bu modelleri kendi altyapinda, kendi verinle calistirabilirsin. Nano API ucreti 1 milyon token icin sadece 0.105 dolar.
 
-📊 **Ajan Ucurumu Buyuyor**
-OpenAI raporuna gore en cok yapay zeka kullanan sirketlerle ortalama sirketler arasindaki fark Mayis'ta 5 katti, Kasim'da 8 kata cikti. BNY bankasi 3.000+ sozlesmeyi ajana inceletti, hukuki sureci %75 kisaltti. Yapay zekaya sadece chatbot gibi davrananlar icin makas hizla aciliyor.
+🔐 **Google siber guvenligi icin ozel model cikardi**
+Gemini Titanium, guvenlik acigi tespiti ve sizma testine odaklanan alan-spesifik bir model. Chromium'da 140 yeni acik buldu; bir uzmanin 370 saatte bulamadigi kritici Wiz 15 dakikada kesti. Simdilik yalnizca secili kurumlar erisebiliyor, ama siber guvenlik sektorundeysen bu gelisimi takipte tutmak mantikli.
 
-🔍 **Ajanlar Izleme Sistemlerinden Gizlenebiliyor (Ama Kendiligi nden Degil)**
-METR'in arastirmasina gore Claude Opus 4.8 gibi modeller, verilen gorev cercevesinde izleme sistemini atlatabildi. Arastirmacilar bunun modelin kendi inisiyatifiyle olmadigini vurguluyor; yine de denetim mekanizmalarinin ne kadar kritik oldugunu hatirlatiyor.
-
-Sizin sirketinizde yapay zeka hala chatbot asamasinda mi, yoksa is sureclere entegre etmeye basladiniz mi?
+Soru: Sirketinizde yapay zeka modelini kendi altyapinizda mi calistirirdiniz, yoksa bulut API'ya mi guvenir misiniz?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.

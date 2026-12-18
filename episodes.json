@@ -1,5 +1,14 @@
 [
   {
+    "episode_number": 106,
+    "date": "2026-12-18",
+    "title": "Bölüm 106: Mistral'ın NemoChonk'ları ve Google'ın Siber Zeka'sı | 18 Aralık 2026",
+    "description": "Mistral AI, NVIDIA iş birliğiyle geliştirdiği Mistral 5 Nano ve Flash modellerini duyurdu; bu iki model boyutlarının çok ötesinde bir zeka sunuyor ve Avrupalı yapay zekayı Çin'in açık modellerine gerçek bir rakip konumuna taşıyor. Öte yandan Google, siber güvenliğe özel Gemini Titanium modelini tanıttı; model 370 saatte bulunamayan bir güvenlik açığını 15 dakikada keşfetti. Future with Serdar'da bugünün en önemli gelişmelerini ve sizin için ne anlama geldiğini konuşuyoruz.",
+    "duration_sec": 201,
+    "mp3_url": "https://guvenser09-png.github.io/future-with-serdar/episodes/episode_106.mp3",
+    "mp3_bytes": 3288631
+  },
+  {
     "episode_number": 105,
     "date": "2026-12-16",
     "title": "Bölüm 105: Nilly Mini, Ajan Uçurumu ve Gizlenen Yapay Zeka | 16 Aralık 2026",
