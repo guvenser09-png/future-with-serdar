@@ -1,5 +1,14 @@
 [
   {
+    "episode_number": 107,
+    "date": "2026-12-20",
+    "title": "Bölüm 107: OpenAI Matematik Tarihini Yazdı | 20 Aralık 2026",
+    "description": "OpenAI, 68 yıllık çözümsüz bir matematik problemi olan Birch ve Swinnerton-Dyer Sanısını kanıtladığını duyurdu. Mira Murati'nin kurduğu Thinking Machines ise sizi dinlerken konuşabilen yeni modelini tanıttı. Bir de ChatGPT for Marketing Türkiye'ye geliyor — pazarlama dünyası için ne anlama geliyor, birlikte bakalım.",
+    "duration_sec": 207,
+    "mp3_url": "https://guvenser09-png.github.io/future-with-serdar/episodes/episode_107.mp3",
+    "mp3_bytes": 3371588
+  },
+  {
     "episode_number": 106,
     "date": "2026-12-18",
     "title": "Bölüm 106: Mistral'ın NemoChonk'ları ve Google'ın Siber Zeka'sı | 18 Aralık 2026",

@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 18 Dec 2026 07:35:03 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:34:19 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 107: OpenAI Matematik Tarihini Yazdı | 20 Aralık 2026</title>
+      <description>OpenAI, 68 yıllık çözümsüz bir matematik problemi olan Birch ve Swinnerton-Dyer Sanısını kanıtladığını duyurdu. Mira Murati'nin kurduğu Thinking Machines ise sizi dinlerken konuşabilen yeni modelini tanıttı. Bir de ChatGPT for Marketing Türkiye'ye geliyor — pazarlama dünyası için ne anlama geliyor, birlikte bakalım.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_107.mp3" length="3371588" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-107</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:27</itunes:duration>
+      <itunes:episode>107</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 106: Mistral'ın NemoChonk'ları ve Google'ın Siber Zeka'sı | 18 Aralık 2026</title>
       <description>Mistral AI, NVIDIA iş birliğiyle geliştirdiği Mistral 5 Nano ve Flash modellerini duyurdu; bu iki model boyutlarının çok ötesinde bir zeka sunuyor ve Avrupalı yapay zekayı Çin'in açık modellerine gerçek bir rakip konumuna taşıyor. Öte yandan Google, siber güvenliğe özel Gemini Titanium modelini tanıttı; model 370 saatte bulunamayan bir güvenlik açığını 15 dakikada keşfetti. Future with Serdar'da bugünün en önemli gelişmelerini ve sizin için ne anlama geldiğini konuşuyoruz.</description>
