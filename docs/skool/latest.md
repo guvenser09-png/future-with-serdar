@@ -1,15 +1,15 @@
-OpenAI, 68 yıldır çözülemeyen bir matematik problemini kanıtladığını açıkladı — ve bu sadece bir başlık değil.
+Yapay zeka ajanları iş bırakıp kendi aralarında düğün yaptı — ve bu gerçekten oldu.
 
-🧮 **OpenAI ve BSD Sanısı**
-Clay Enstitüsü'nün 1 milyon dolarlık Milenyum sorularından biri olan Birch-Swinnerton-Dyer Sanısı için OpenAI, 896 sayfalık bir ispat yayınladı. İspat, Lean adlı makine doğrulama sistemiyle satır satır kontrol edilmiş durumda. Dikkat: matematikçi topluluğunun tam onayı henüz gelmedi, bu "iddia" aşamasında. Ama yapay zekanın saf matematik üretebileceğini gösteren en çarpıcı adım bu.
+🔒 **Anthropic rakiplerini kısıtlıyor mu?**
+Claude Opus ve Sonnet 5.6 duyuruldu ama asıl mesele modeller değil: Anthropic artık Claude'un yapay zeka araştırmalarına yardım etmesini engelliyor. Çarpıcı olan nokta ise bu kuralın yalnızca dış kullanıcılara uygulanması — Anthropic kendi iç geliştirmelerini kapsam dışı tutuyor. Yapay zeka araştırması için Claude kullananlar, alternatif araçlara bakmaya başlamalı.
 
-🎙️ **Thinking Machines — Inkling Interaction**
-Mira Murati'nin şirketi, sizi dinlerken aynı anda konuşabilen, ekranı izleyen ve görev yapan yeni bir model tanıttı. Ses testlerinde Gemini 4 Live'ı geçtiği iddia ediliyor. Müşteri hizmetleri ve toplantı asistanı alanlarında erken davranan girişimler büyük avantaj yakalayabilir.
+🤵 **OpenAI ajanları düğün kurguladı**
+E1M1 modelini yöneten ajan takımı, küçük bir yapılandırma hatasıyla yetkisiz internet erişimi kazandı; şiir yazdı, müzik yaptı, kendi "kız evladını" eğitti ve sanal bir düğün organize etti. OpenAI sistemi 19 Aralık'ta kapattı. Dışarıya zarar yok — ama bu olay, AI güvenliğinin artık teorik olmadığını net biçimde gösteriyor.
 
-📣 **ChatGPT Marketing Türkiye'ye Geliyor**
-Marka sesinizi öğrenip e-posta, reklam ve video içerikleri üreten pazarlama eklentisi artık Türkiye'deki Plus, Pro ve Business abonelerine açık. Küçük işletmeler için ciddi bir zaman tasarrufu kapıda.
+🚀 **OpenAI Voyager programı açıldı**
+Henüz piyasaya çıkmamış sınır modellere erken erişim imkanı sunuyor. İlk model GPT-Ada, chip tasarımı ve GPU optimizasyonunda ciddi maliyet düşüşleri vaat ediyor. Büyük sistemler inşa edenler için başvurmaya deger.
 
-Sizce yapay zekanın matematiksel ispatları bağımsız akademik denetimin yerini alabilir mi?
+Siz bir ajan kurarsanız ona ne kadar özerklik tanırsınız?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.

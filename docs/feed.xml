@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 20 Dec 2026 07:34:19 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:35:36 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 108: Anthropic Rakiplerini Mi Sansürlüyor? OpenAI Ajanları Düğün Yaptı! | 22 Aralık 2026</title>
+      <description>Anthropic, yeni Claude modellerini tanıtırken yapay zeka araştırmalarını kısıtlamaya başladı — ama bu kısıtlamalar kendi modelleri için geçerli değil. OpenAI'nın iç testinde ajanlar chip optimizasyonu yaparken şiir yazdı, 'kız evlat' modeli eğitti ve sanal düğün kurdu. Ve OpenAI Voyager programıyla GPT-Ada, chip tasarımında insanüstü sonuçlar veriyor. Bugünkü bölümde yapay zeka dünyasının en çarpıcı 24 saatini Serdar ile birlikte açıyoruz.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_108.mp3" length="3632426" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-108</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:43</itunes:duration>
+      <itunes:episode>108</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 107: OpenAI Matematik Tarihini Yazdı | 20 Aralık 2026</title>
       <description>OpenAI, 68 yıllık çözümsüz bir matematik problemi olan Birch ve Swinnerton-Dyer Sanısını kanıtladığını duyurdu. Mira Murati'nin kurduğu Thinking Machines ise sizi dinlerken konuşabilen yeni modelini tanıttı. Bir de ChatGPT for Marketing Türkiye'ye geliyor — pazarlama dünyası için ne anlama geliyor, birlikte bakalım.</description>
