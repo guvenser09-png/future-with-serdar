@@ -25,7 +25,18 @@ Bu programın kendisi de bir yapay zeka deneyi: senaryo, ses ve yayın tamamen o
       <itunes:name>Serdar Güven</itunes:name>
       <itunes:email>guvenser09@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 26 Dec 2026 07:34:16 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:33:42 +0300</lastBuildDate>
+    <item>
+      <title>Bölüm 111: Claude'a Truva Atı, Çip Savaşı ve Yapay Zeka ile Yeni Gezegen | 28 Aralık 2026</title>
+      <description>Bugün Anthropic mühendislerinden gelen şoke eden bir itiraf, Trump'ın çip ihracat yasasına dair sert uyarısı ve GPT-6.3 Astra'nın uzayda keşfettiği yeni gezegen adayı masada. Teknolojiyi yakından takip edenlerin kaçırmaması gereken bir bölüm. Future with Serdar ile yapay zeka dünyasında son 24 saate hoş geldiniz.</description>
+      <enclosure url="https://guvenser09-png.github.io/future-with-serdar/episodes/episode_111.mp3" length="3090090" type="audio/mpeg"/>
+      <guid isPermaLink="false">fws-ep-111</guid>
+      <pubDate>Mon, 28 Dec 2026 08:30:00 +0300</pubDate>
+      <itunes:author>Serdar Güven</itunes:author>
+      <itunes:duration>00:03:09</itunes:duration>
+      <itunes:episode>111</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bölüm 110: Çip Savaşı ve Güvenlik Depremi | 26 Aralık 2026</title>
       <description>Trump'ın Çin'e yönelik yapay zeka çip kısıtlamalarını imzalama kararı, küresel yarı iletken dengesini sarsıyor. Öte yandan 2026, yapay zeka güvenlik araştırmacılarının peş peşe istifa ettiği bir yıl olarak tarihe geçiyor. Bugünkü bölümde bu iki büyük gelişmeyi ve Anthropic'e yönelik bir gizlilik sorusunu masaya yatırıyoruz.</description>
