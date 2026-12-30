@@ -1,5 +1,14 @@
 [
   {
+    "episode_number": 112,
+    "date": "2026-12-30",
+    "title": "Bölüm 112: Cep Telefonu Kadar Model, Gemini Hırsızlığı ve 2027'nin Ekonomisi | 30 Aralık 2026",
+    "description": "Bugün Marlin-4B ile tanışıyoruz: sadece 2.6 GB boyutunda ama 24 milyar parametreli modelleri geçen bu küçük dev neden önemli? Ayrıca Google'ın Gemini 4 model kodları çalındı; saldırganlar nasıl içeri girdi? Ve 2027 tahminleri: yapay zeka kullanmak ucuzlarken inşa etmek pahalılaşıyor. Future with Serdar'da her gün yapay zeka dünyasındaki gelişmeleri sade ve yorumlu anlatıyoruz.",
+    "duration_sec": 196,
+    "mp3_url": "https://guvenser09-png.github.io/future-with-serdar/episodes/episode_112.mp3",
+    "mp3_bytes": 3204088
+  },
+  {
     "episode_number": 111,
     "date": "2026-12-28",
     "title": "Bölüm 111: Claude'a Truva Atı, Çip Savaşı ve Yapay Zeka ile Yeni Gezegen | 28 Aralık 2026",
