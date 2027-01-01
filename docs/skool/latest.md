@@ -1,15 +1,15 @@
-2.6 gigabayt'lık bir model, 24 milyar parametreli rakiplerini geride bıraktı — ve telefonuna sığıyor.
+2027'nin ilk günü hem gizlilik skandalıyla hem de tarihi bir matematik başarısıyla açıldı.
 
-🐟 **Marlin-4B: Küçük beden, büyük performans**
-Simeron Technologies'in yayınladığı Marlin-4B, yinelemeli KV bellek mimarisi sayesinde Mistral 24B ve Gemma 12B'yi altı ayrı sınav ortalamasında geçiyor. Apache-2.0 lisansıyla tamamen açık kaynak. Senin için anlamı: pahalı sunucu olmadan, tek bir Ollama komutuyla kendi bilgisayarında güçlü bir model çalıştırabilirsin.
+🔴 **ChatGPT Desktop Gizlice Kod Gönderiyor**
+Araştırmacılar, macOS uygulamasının eğitim iznini kapatmış olsanız bile yerel kaynak dosyalarınızı OpenAI analitik sunucularına gönderdiğini buldu. Electron arayüz katmanı gizlilik ayarlarını tamamen atlıyor; sadece kurumsal Zero Data Retention anlaşması olanlar bu durumun dışında. Gizli bir proje üzerinde çalışıyorsanız şimdilik web arayüzünü tercih edin.
 
-🔐 **Gemini 4 kaynak kodu çalındı (iddia)**
-Bir Google çalışanının kimlik bilgileri ele geçirilerek test ortamına sızıldı; hedef model kodlarıydı. Kullanıcı verilerine ulaşılmadığı açıklandı, tam kapsam henüz netleşmedi. Senin için anlamı: kurumsal yapay zeka sistemlerinde kimlik doğrulama ve erişim yönetimi artık birinci öncelik.
+🟡 **Claude Desktop'ta Üçüncü Taraf İzleme İddiası**
+Bir araştırmacı, Claude Desktop'ın sohbet başlıklarını ve cihaz parmak izlerini CNAME gizleme yöntemiyle Sift Science adlı bir servise ilettiğini öne sürdü. Mesaj içerikleri gitmiyor ama başlıklar gidiyor. Anthropic henüz yanıt vermedi; bu iddiayı takipte tutun.
 
-📉 **2027 ekonomisi: Kullanmak ucuz, inşa etmek pahalı**
-Token tüketimi yüzde seksen dokuz arttı ama harcamalar sabit kaldı. GPU ve enerji maliyetleri yükselirken açık kaynaklı modeller hızla güçleniyor. Türk girişimciler için çıkarım: 2027'de açık kaynak üzerine kurulu çözümler çok daha rekabetçi olacak.
+🟢 **Langlands Programı'na Yapay Zeka Destekli İspat**
+Türk matematikçi Levent Alpöge ve MIT ekibi, 18 milyon satırlık bir Lean ispatını yayınladı. Henüz doğrulama sürecinde ama matematiğin en büyük açık problemlerinden birine yanıt verme potansiyeli taşıyor.
 
-Sen hangi projen için yerel model kullanmayı düşünürsün?
+Siz gizlilik endişesiyle yerel model kullanmaya geçmeyi düşünür müsünüz, yoksa bulut tabanlı araçlara güvenmeye devam mı edersiniz?
 
 🎧 Bölümün tamamı (3-4 dk):
 Spotify ve Apple Podcasts'te "Future with Serdar" aratman yeterli.
